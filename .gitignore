@@ -1,0 +1,9 @@
+
+doc/
+bin/
+.vscode/ltex.*.txt
+**/*.class
+
+*.class
+*.log
+*.tmp
