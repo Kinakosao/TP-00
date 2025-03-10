@@ -1,3 +1,5 @@
+package tp01;
+
 class Score{
     String name;
     int score;

@@ -1,3 +1,5 @@
+package tp02;
+
 import java.util.Random; 
 
 class Dice{

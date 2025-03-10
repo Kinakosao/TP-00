@@ -1,0 +1,14 @@
+{
+    "java.project.sourcePaths": [
+        "src",
+        "test"
+    ],
+    "java.project.referencedLibraries": [
+        "/home/infoetu/benjamin.hanquart.etu/gitclone/dev-oo/lib/junit-platform-console-standalone-1.12.0.jar",
+        "/home/infoetu/benjamin.hanquart.etu/gitclone/dev-oo/lib/res02-tpQU.jar",
+        "/home/infoetu/benjamin.hanquart.etu/gitclone/dev-oo/lib/tp04-res.jar",
+        "/home/infoetu/benjamin.hanquart.etu/gitclone/dev-oo/lib/tp03_res.jar"
+    ],
+    "java.project.outputPath": "bin",
+    "java.debug.settings.onBuildFailureProceed": true
+}

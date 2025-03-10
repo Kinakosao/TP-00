@@ -1,3 +1,5 @@
+package tp01;
+
 class UseHighScore3{
     public static void main(String[] args){
         HighScore test =new HighScore(3);

@@ -1,3 +1,5 @@
+package tp04;
+
 class StudentAbs{
     private Student etu;
     private int nbAbscence;
@@ -9,7 +11,7 @@ class StudentAbs{
 
     StudentAbs(String forename,String name, double grades,int nbAbscence){
         this.nbAbscence=nbAbscence;
-        this.etu.Student(forename,name,grades,);
+        this.etu.Student(forename,name,grades);
     }
 
     public String toString(){

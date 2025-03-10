@@ -1,3 +1,5 @@
+package tp02;
+
 class NDicePlayerGame{
     DicePlayer[] totalPlayer;
 
@@ -15,8 +17,6 @@ class NDicePlayerGame{
         }
     }
 
-    DicePlayer[] getWinners(){
-        
-    }
+    
 
 }

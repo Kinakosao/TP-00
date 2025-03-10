@@ -1,3 +1,5 @@
+package tp02;
+
 public class UseCompetitor {
 	public static void main(String[] args) {
 		Competitor[] comp=new Competitor[100];

@@ -1,3 +1,4 @@
+package tp02;
 class DicePlayer{
     private String name;
     private int nbDiceRolls;
@@ -41,7 +42,7 @@ class DicePlayer{
     }
 
     int compareNbDiceRolls(DicePlayer other){
-        if(this.nbDiceRolls<other.nbDiceRolls)return this.nbDiceRolls
+        if(this.nbDiceRolls<other.nbDiceRolls)return this.nbDiceRolls;
         return other.nbDiceRolls; 
     }
 }

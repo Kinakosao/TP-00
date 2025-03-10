@@ -1,3 +1,5 @@
+package tp01;
+
 class HighScore{
     Score[] top;
 
@@ -20,7 +22,6 @@ class HighScore{
     }
     public String toString(){
         String resultat= "TOP SCORE:\n";
-        int idx=0;
         int nbslotfree=this.getNbFreeSlot();
         int nbslotuse=this.top.length-nbslotfree;
         for(int i=0;i<nbslotuse;i++){
@@ -84,7 +85,7 @@ class HighScore{
             }
         }
         if(findname && highestscore){
-            this.top[idxfindname]
+            this.top[idxfindname];
         }
     }
 }

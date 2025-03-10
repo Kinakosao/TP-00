@@ -1,3 +1,6 @@
+package tp02;
+
+
 class Competitor{
     private String numberSign;
     private int time;

@@ -1,3 +1,5 @@
+package tp02;
+
 class TwoDicePlayerGame{
     DicePlayer first;
     DicePlayer second;
