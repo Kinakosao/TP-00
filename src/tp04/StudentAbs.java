@@ -15,7 +15,7 @@ class StudentAbs{
     }
 
     public String toString(){
-        return this.etu.toString+" nbAbs = "+nbAbscence;
+        return this.etu.toString()+" nbAbs = "+nbAbscence;
     }
     public boolean equals(Object obj){
         if(this == obj) return true;
