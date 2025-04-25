@@ -1,19 +1,21 @@
-package tpQU.tp03;
-
-public abstract class  Student extends Person{
-    boolean thirdTimeCredit;
+public abstract class Student extends Person {
+    protected boolean thirdTimeCredit;
     
-    Student(String name, String forename, boolean thirdTimeCredit){
+    public Student(String name, String forename) {
+        super(name, forename);
+        this.thirdTimeCredit=false;
+    }
+
+    public Student(String name, String forename,boolean thirdTimeCredit){
         super(name, forename);
         this.thirdTimeCredit=thirdTimeCredit;
     }
-    Student(String name, String forename){
-        super(name,forename);
-        this.thirdTimeCredit=false;
-    }
-    abstract public int getDefaultDuration();
-    abstract public int getDuration();
-        public String toString(){
-        return super.toString();
-    }
+    public abstract int getDefaultDuration();
+
+    public abstract int getDuration();
+
+    @Override
+    public String toString(){
+        return super.toString() +" ("+this.getDuration()+")";
+    }   
 }
