@@ -1,16 +1,14 @@
-package tpQU.tp03;
-
-public class UseStudent {
+public class UseStudent{
     public static void main(String[] args) {
-            Person A= new Person("Alice","a");
-            StudentBUT1 B= new StudentBUT1("Bruno","b");
-            StudentBUT2 C= new StudentBUT2("Clement", "c");
-            System.out.println(A);
-            System.out.println(B);
-            System.out.println(C);
-            Student2 D= new Student2("kingkong", "d");
-            Student1 E= new Student1("godzilla", "e");
-            System.out.println(D);
-            System.out.println(E);
+        Person a=new Person("Alice","A");
+        Student1 b=new Student1("Bruno","B");
+        Student2 c= new Student2("Clement","C");
+        System.out.println(a);
+        System.out.println(b);
+        System.out.println(c);
+        StudentBUT1 d = new StudentBUT1("Didier", "D");
+        StudentBUT2 e = new StudentBUT2("Enigma", "E");
+        System.out.println(d);
+        System.out.println(e);
     }
 }
