@@ -56,7 +56,7 @@ public class Shop {
                         for(int j=0;j<this.shelving.get(i).) // je me suis perdu a partir de la
                     }
                 }
-            }
+               }
         }
     
 }
